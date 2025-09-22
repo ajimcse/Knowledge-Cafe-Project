@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "cover": "https://plus.unsplash.com/premium_photo-1661877737564-3dfd7282efcb?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Top 10 ES6 Features You Must Know",
+    "author_img": "https://i.ibb.co/Sn7zB4q/gir12.jpg",
+    "author": "Hamza Sohail",
+    "posted_date": "Mar 14 (4 Days ago)",
+    "reading_time": 5,
+    "hashtags": ["beginners", "es6"]
+  },
+  {
+    "id": 2,
+    "cover": "https://raw.githubusercontent.com/ProgrammingHero1/knowledge-cafe/26070e477efd3b6207da47fb8314f13844142053/images/4.jpg",
+    "title": "A Simple Guide to Async/Await in JavaScript",
+ "author_img": "https://i.ibb.co/Sn7zB4q/gir12.jpg",
+    "author": "Sadia Rahman",
+    "posted_date": "Apr 02 (2 Days ago)",
+    "reading_time": 6,
+    "hashtags": ["javascript", "async"]
+  },
+  {
+    "id": 3,
+    "cover": "https://raw.githubusercontent.com/ProgrammingHero1/knowledge-cafe/26070e477efd3b6207da47fb8314f13844142053/images/3.png",
+    "title": "Understanding Objects and Arrays — Step by Step",
+    "author_img": "https://i.ibb.co/Sn7zB4q/gir12.jpg",
+    "author": "Tanmoy Alam",
+    "posted_date": "May 10 (1 Week ago)",
+    "reading_time": 7,
+    "hashtags": ["objects", "arrays", "tutorial"]
+  },
+  {
+    "id": 4,
+    "cover": "https://i.ibb.co/84Zfw2n/1.jpg",
+    "title": "Build a Small Full-Stack App with React & Node",
+    "author_img": "https://i.ibb.co/Sn7zB4q/gir12.jpg",
+    "author": "Ayesha Khan",
+    "posted_date": "Jun 01 (Today)",
+    "reading_time": 8,
+    "hashtags": ["react", "full_stack", "project"]
+  }
+]
